@@ -5,4 +5,6 @@ Then open a command prompt and go to the directory where the stick game files ar
 
 Then to start the game: "**node index.js**"
 
-The game will be available at the following url: "**localhost**"
+For play at your servers change **var socket = io.connect('http://stick-game.thomas-t.fr:80');** to **var socket = io.connect('http://127.0.0.1:3032');**
+
+The game will be available at the following url: "**127.0.0.1:3032**"
